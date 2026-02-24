@@ -1,0 +1,133 @@
+.table-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.feature-flags-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.feature-flags-table thead {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.feature-flags-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.feature-flags-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s;
+}
+
+.feature-flags-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.feature-flags-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.feature-flags-table td {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+.name-cell {
+  font-weight: 500;
+  color: #111827;
+}
+
+.date-cell {
+  color: #6b7280;
+}
+
+.action-cell {
+  text-align: center;
+}
+
+/* Environment Badges */
+.environment-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.environment-badge.production {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.environment-badge.staging {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.environment-badge.development {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge.enabled {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.disabled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  color: #6b7280;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state p {
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-container {
+    overflow-x: auto;
+  }
+
+  .feature-flags-table {
+    min-width: 600px;
+  }
+
+  .feature-flags-table th,
+  .feature-flags-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
